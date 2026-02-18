@@ -1,0 +1,124 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+    <section class="aira-home-hero">
+        <!-- Background Elements -->
+        <div class="hero-shapes">
+            <div class="aira-shape aira-shape-1"></div>
+            <div class="aira-shape aira-shape-2"></div>
+            <div class="aira-shape aira-shape-3"></div>
+            <div class="aira-shape aira-shape-4"></div>
+            <div class="aira-shape aira-shape-5"></div>
+        </div>
+
+        <div class="aira-container">
+            <div class="hero-content">
+                <div class="badge-location">
+                    <i class="fa-solid fa-location-dot"></i>
+                    BASED IN NYC
+                </div>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="text-aira-orange">Lily</span> Potter
+                </h1>
+                <p class="hero-subtitle">
+                    UI/UX Designer based in NYC crafting <span class="text-blue">playful</span> and
+                    <span class="text-yellow">functional</span> digital experiences.
+                </p>
+                <div class="hero-actions">
+                    <a class='btn-hero-primary' href='/work'>Explore My Work <i
+                            class="fa-solid fa-arrow-right-long"></i></a>
+                    <a href="#approach" class="btn-hero-outline">My Approach</a>
+                </div>
+            </div>
+
+            <div class="scroll-indicator">
+                <span class="scroll-text">SCROLL</span>
+                <div class="mouse-icon">
+                    <div class="mouse-wheel"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Service Section -->
+    <section id="services" class="services section-padding">
+        <div class="aira-container">
+            <div class="section-head-mb">
+                <h2 class="section-title">My Approach</h2>
+                <p class="section-desc">
+                    I believe that design should be more than just pretty pixels. It should
+                    tell a story, solve a problem, and leave a lasting impression.
+                </p>
+                <div class="accent-dots">
+                    <div class="dot dot-1"></div>
+                    <div class="dot dot-2"></div>
+                    <div class="dot dot-3"></div>
+                </div>
+            </div>
+
+            <div class="service-grid">
+                <!-- Card 1 -->
+                <div class="aira-card">
+                    <div class="card-icon icon-orange">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h3 class="card-title">Playful Design</h3>
+                    <p class="card-text">Bringing joy through motion, color, and unexpected delight. I design for
+                        humans, not just users.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="aira-card">
+                    <div class="card-icon icon-blue">
+                        <i class="fa-solid fa-shapes"></i>
+                    </div>
+                    <h3 class="card-title">Functional UX</h3>
+                    <p class="card-text">Ensuring every pixel serves a purpose. Aesthetics and utility are two sides of
+                        the same coin.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="aira-card">
+                    <div class="card-icon icon-yellow">
+                        <i class="fa-solid fa-hand-pointer"></i>
+                    </div>
+                    <h3 class="card-title">Interactive Feel</h3>
+                    <p class="card-text">Building tactile feels into digital spaces. Prototypes that feel like real,
+                        breathing products.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Section -->
+    <section class="project section-padding">
+        <div class="container">
+            <div class="section-preview-head">
+                <h2>Latest Project Preview</h2>
+                <div class="line-accent"></div>
+            </div>
+
+            <div class="aira-project-card">
+                <div class="project-img">
+                    <img src="{% static 'img/project_1.png' %}" alt="Project Image">
+                </div>
+                <div class="project-info">
+                    <div class="badge-group">
+                        <span class="badge-tag tag-orange">CASE STUDY</span>
+                        <span class="badge-tag tag-blue">FINTECH APP</span>
+                    </div>
+                    <h3>Neon Bank: Redefining Personal Finance</h3>
+                    <p>A complete overhaul of a legacy banking platform, focusing on accessibility, micro-interactions,
+                        and a vibrant design language.</p>
+                    <div class="skill-list">
+                        <span class="skill">User Research</span>
+                        <span class="skill">UI Design</span>
+                        <span class="skill">Prototyping</span>
+                    </div>
+                    <a class="link-case">View Case Study <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+{% endblock content %}

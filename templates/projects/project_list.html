@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+    <div class="projects-page section-padding">
+        <!-- Background Elements -->
+        <div class="hero-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+
+            <!-- Margin focused placement -->
+            <div class="aira-shape aira-shape-2"></div>
+            <div class="aira-shape aira-shape-4"></div>
+            <div class="aira-shape aira-shape-9"></div>
+            <div class="aira-shape aira-shape-3"></div>
+            <div class="aira-shape aira-shape-6"></div>
+        </div>
+
+        <div class="aira-container">
+            <header class="project-hero">
+                <span class="badge-location">{{ projects_badge }}</span>
+{#                <h1 class="hero-title">Selected <span class="text-aira-orange">Work.</span></h1>#}
+                <h1 class="hero-title">{{ projects_title }}</h1>
+                <p class="hero-subtitle">{{ projects_description }}</p>
+            </header>
+            <div class="container-fluid">
+                <div class="row">
+                    {% for project in projects %}
+                        <div class="col-md-6">
+                            <div class="project-list-item">
+                                <div class="project-img-box">
+                                    <img src="{{ project.featured_image.medium.url }}" alt="{{ project.title }}">
+                                    <div class="cats">
+                                        {% for category in project.categories %}
+                                        	<span class="cat">{{ category.title }}</span>
+                                        {% endfor %}
+                                    </div>
+                                </div>
+                                <h3 class="title">{{ project.title }}</h3>
+                                <p class="subtitle">{{ project.description }}</p>
+                                <a href="{{ project.get_absolute_url }}" class="link">{{ projects_details_link_text }} <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    {% endfor %}
+                </div>
+            </div>
+
+            <div class="contact-cta">
+                <h2 class="title">Ready for something <br><span>extraordinary?</span></h2>
+                <p class="subtitle">I'm currently looking for new projects in NYC and beyond. Let's make something
+                    colorful.</p>
+                <button class="btn-hero-primary">Get in Touch</button>
+            </div>
+        </div>
+    </div>
+{% endblock content %}

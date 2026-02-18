@@ -1,0 +1,156 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Aira – Multipurpose Django Web Application</title>
+
+    <meta name="description"
+          content="Aira is a modern multipurpose web application built with Python and Django, offering reusable apps, scalable architecture, and clean development practices.">
+    <meta name="keywords"
+          content="Aira, Django, Python, Web Application, Reusable Apps, Django Framework, REST API, Scalable Web App">
+    <meta name="author" content="Aira Team">
+    <meta name="generator" content="Django">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Aira – Multipurpose Django Web Application">
+    <meta property="og:description"
+          content="Build faster with Aira, a reusable and scalable Django web application framework.">
+    <meta property="og:url" content="https://aira.com/">
+    <meta property="og:site_name" content="Aira">
+    <meta property="og:image" content="https://aira.com/static/images/og-image.jpg">
+    <meta property="og:image:secure_url" content="https://aira.com/static/images/og-image.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Aira Django Web Application">
+    <meta property="og:locale" content="en_US">
+
+    <meta name="rating" content="general">
+    <meta name="distribution" content="global">
+    <meta name="revisit-after" content="7 days">
+    <meta name="language" content="English">
+
+    <link rel="icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <link rel="canonical" href="https://aira.com/">
+    <link rel="stylesheet" href="{% static 'css/fontawesome.all.css' %}">
+    <link rel="stylesheet" href="{% static 'css/bootstrap.css' %}">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<header class="aira-navbar container-fluid">
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#airaNavbar"
+                    aria-controls="airaNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <a class="navbar-brand" href="#"><img src="{% static 'images/logo.svg' %}" alt="Aira" class="aira-logo"></a>
+            <div class="collapse navbar-collapse" id="airaNavbar">
+                <ul class="navbar-nav ms-auto me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About Us</a>
+                    </li>
+                </ul>
+                <a href="#" class="aira-contact-btn">Contact</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+{% block content %}
+
+{% endblock content %}
+
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="nav-logo">
+                    <img src="{% static 'images/logo.png' %}" alt="logo" width="40">
+                    Lily Potter
+                </div>
+                <p>A playful UI/UX Designer weaving together strategy and aesthetics to create products that feel
+                    like magic.</p>
+            </div>
+
+            <div class="footer-column">
+                <h4>NAVIGATION</h4>
+                <ul>
+                    <li><a href='/work'>Selected Work</a></li>
+                    <li><a href='/about'>About Me</a></li>
+                    <li><a href='/services'>Process</a></li>
+                    <li><a href="#">Resources</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>CONNECT</h4>
+                <ul>
+                    <li><a href="#" class="connect-link">
+                        <div class="connect-icon"><i class="fa-solid fa-link"></i></div>
+                        LinkedIn
+                    </a></li>
+                    <li><a href="#" class="connect-link">
+                        <div class="connect-icon"><i class="fa-solid fa-pen-nib"></i></div>
+                        Dribbble
+                    </a></li>
+                    <li><a href="#" class="connect-link">
+                        <div class="connect-icon"><i class="fa-solid fa-briefcase"></i></div>
+                        Behance
+                    </a></li>
+                    <li><a href="#" class="connect-link">
+                        <div class="connect-icon"><i class="fa-brands fa-instagram"></i></div>
+                        Instagram
+                    </a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>LOCAL TIME</h4>
+                <div class="local-time">
+                    <div class="connect-icon" style="background: #FFF1F4; color: #FF4D8D; border: none;"><i
+                            class="fa-solid fa-location-dot"></i></div>
+                    <div class="time-info">
+                        <strong>Brooklyn, NYC</strong>
+                        <span>EST (GMT-5)</span>
+                    </div>
+                </div>
+                <div class="availability-tag">
+                    <span class="tag-head">AVAILABILITY</span>
+                    <p>Currently exploring full-time opportunities & freelance gigs</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Lily Potter. All rights reserved.</p>
+            <div class="handcrafted-badge">
+                Handcrafted with <i class="fa-solid fa-heart"></i> in NYC
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="{% static 'js/fontawesome.all.js' %}"></script>
+<script src="{% static 'js/jquery.min.js' %}"></script>
+<script src="{% static 'js/bootstrap.all.js' %}"></script>
+<script src="{% static 'js/main.js' %}"></script>
+</body>
+</html>
