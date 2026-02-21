@@ -7,7 +7,8 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('editorjs/', include('django_editorjs_fields.urls')),
     path('', include('apps.aira.urls', namespace='aira')),
-    path('projects/', include('apps.projects.urls', namespace='projects'))
+    path('projects/', include('apps.projects.urls', namespace='projects')),
+    path('services/', include('apps.services.urls', namespace='services')),
 ]
 
 if settings.DEBUG:

@@ -1,0 +1,111 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+    <section class="aira-services-hero">
+        <!-- Background Elements -->
+        <div class="hero-shapes">
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+
+            <!-- Cluster around CTA card -->
+            <div class="aira-shape aira-shape-7"></div>
+            <div class="aira-shape aira-shape-8"></div>
+            <div class="aira-shape aira-shape-1"></div>
+            <div class="aira-shape aira-shape-4"></div>
+            <div class="aira-shape aira-shape-5"></div>
+        </div>
+
+        <div class="aira-container">
+            <div class="aira-cta-card">
+                <div class="aira-cta-card-content">
+                    <span class="aira-badge-magic">ACCEPTING NEW CHALLENGES</span>
+                    <h2 class="aira-cta-headline">Ready to craft some <br><span class="aira-text-pink-magic">digital magic?</span>
+                    </h2>
+                    <p class="aira-cta-desc">Whether it's a bold new startup or a complex enterprise tool, I'll bring
+                        the NYC
+                        energy and design precision your project deserves.</p>
+                </div>
+                <div class="aira-cta-card-actions">
+                    <a href="#" class="aira-btn-pink-large">Start a Project</a>
+                    <div class="aira-cta-email-block">
+                        <span class="email-label">Drop me a line</span>
+                        <a href="mailto:hello@lilypotter.design" class="email-address">hello@lilypotter.design</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    {% if processes %}
+        <section class="aira-processes section-padding">
+            <div class="aira-container">
+                <div class="process-head section-head-mb">
+                    <h2 class="section-title">My Design Process</h2>
+                    <p class="section-desc">From the first spark of an idea to the final pixel-perfect launch, here's
+                        how I
+                        bring magic to life.</p>
+                    <div class="accent-dots">
+                        <div class="dot dot-1"></div>
+                        <div class="dot dot-2"></div>
+                        <div class="dot dot-3"></div>
+                    </div>
+                </div>
+
+                <div class="container-fluid">
+                    <div class="row">
+                        {% for process in processes %}
+                            <div class="col-6 col-md-3">
+                                <div class="aira-process-item process-{{ process.random_class }}">
+                                    <div class="process-number">{{ forloop.counter|stringformat:"02d" }}</div>
+                                    <h3>{{ process.title }}</h3>
+                                    <p>{{ process.description }}</p>
+                                </div>
+                            </div>
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
+        </section>
+    {% endif %}
+
+    {% if services %}
+        <section id="services" class="services section-padding">
+            <div class="aira-container">
+                <div class="section-head-mb">
+                    <h2 class="section-title">My Approach</h2>
+                    <p class="section-desc">
+                        I believe that design should be more than just pretty pixels. It should
+                        tell a story, solve a problem, and leave a lasting impression.
+                    </p>
+                    <div class="accent-dots">
+                        <div class="dot dot-1"></div>
+                        <div class="dot dot-2"></div>
+                        <div class="dot dot-3"></div>
+                    </div>
+                </div>
+
+                <div class="container-fluid">
+                    <div class="row g-3">
+                        {% for service in services %}
+                            <div class="col-md-4">
+                                <div class="aira-card">
+                                    <div class="card-icon icon-set-{{ service.icon_class }}">
+                                        <i class="{{ service.fontawesome_class }}"></i>
+                                    </div>
+                                    <h3 class="card-title">{{ service.title }}</h3>
+                                    <p class="card-text">{{ service.description }}</p>
+                                </div>
+                            </div>
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        {% include 'includes/pagination.html' %}
+    {% endif %}
+
+{% endblock content %}
