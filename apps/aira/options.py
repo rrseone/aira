@@ -26,6 +26,39 @@ def create_default_options():
         },
         "projects_badge": {"value": "CREATIVE PORTFOLIO", "priority": 100},
         "projects_details_link_text": {"value": "EXPLORE PROJECT", "priority": 100},
+
+        # ================= SERVICES =================
+        "services_title": {"value": "My Approach", "priority": 150},
+        "services_subtitle": {"value": "My Valuable Services", "priority": 151},
+        "services_description": {
+            "value": (
+                "I believe that design should be more than just pretty pixels. It should tell a story, solve a problem, and leave a lasting impression."
+            ),
+            "priority": 152
+        },
+        "services_hero_badge": {"value": "ACCEPTING NEW CHALLENGES", "priority": 170},
+        "services_hero_title": {"value": "Ready to craft some digital magic?", "priority": 171},
+        "services_hero_description": {
+            "value": (
+                "Whether it's a bold new startup or a complex enterprise tool, I'll bring the NYC energy and design precision your project deserves."
+            ),
+            "priority": 172
+        },
+        "services_hero_contact_label": {"value": "Start a Project", "priority": 175},
+        "services_hero_email_label": {"value": "Drop me a line", "priority": 176},
+
+        "services_process_title": {"value": "My Design Process", "priority": 180},
+        "services_process_description": {"value": "From the first spark of an idea to the final pixel-perfect launch, here's how I bring magic to life.", "priority": 181},
+
+        # ================= CONTACTS =================
+        "contact_title": {"value": "Contact Us", "priority": 400},
+        "contact_subtitle": {"value": "Let's Explore With Us", "priority": 401},
+        "contact_description": {
+            "value": (
+                "Redefining enterprise banking with a focus on high-energy data visualization and human-centric flows."
+            ),
+            "priority": 402
+        },
     }
 
     for key, data in default_texts.items():

@@ -7,7 +7,7 @@ class ProjectListView(ListView):
     model = Project
     template_name = 'projects/project_list.html'
     context_object_name = 'projects'
-    paginate_by = 6
+    paginate_by = 4
 
     def get_queryset(self):
         return Project.objects.active()

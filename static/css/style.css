@@ -1,26 +1,31 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;500;600;700&display=swap');
 
 :root {
-    /* Precise Colors from Design */
-    --aira-orange: #FF7D52;
-    --aira-yellow: #FFD43B;
-    --aira-blue: #00D1FF;
-    --aira-dark: #202020;
-    --aira-orange-text: #FF7D52;
-    --aira-yellow-text: #FFD43B;
-    --aira-blue-text: #00D1FF;
-    --aira-dark-text: #202020;
-    --aira-text-muted: #666666;
-    --aira-bg: #FFFFFF;
-    --aira-bg-alt: #F9FAFB;
+    --clr-orange: #FF7D52;
+    --clr-yellow: #FFD43B;
+    --clr-blue: #00D1FF;
+    --clr-green: #008000;
+    --clr-dark: #202020;
 
-    /* Card/Badge Colors */
-    --aira-badge-orange: #FFF1EB;
-    --aira-card-orange: #FFF1EB;
-    --aira-card-blue: #E0F7FA;
-    --aira-card-yellow: #FFFDE7;
+    --clr-orange-text: #FF7D52;
+    --clr-yellow-text: #FFD43B;
+    --clr-blue-text: #00D1FF;
+    --clr-green-text: #008000;
+    --clr-dark-text: #202020;
 
-    /* Spacing & Layout */
+    --clr-bg: #FFFFFF;
+    --clr-bg-alt: #F9FAFB;
+
+    --clr-text-muted: #666666;
+
+    --clr-badge-orange: #FFF1EB;
+
+    --clr-card-orange: #fff0e8;
+    --clr-card-yellow: #fffde6;
+    --clr-card-blue: #E0F7FA;
+    --clr-card-green: #e2ffe2;
+    --clr-card-dark: #c5c5c5;
+
     --font-heading: 'Outfit', sans-serif;
     --font-body: 'Inter', sans-serif;
     --transition: cubic-bezier(0.23, 1, 0.32, 1);
@@ -34,8 +39,8 @@
 
 body {
     font-family: var(--font-body);
-    color: var(--aira-dark);
-    background-color: var(--aira-bg);
+    color: var(--clr-dark);
+    background-color: var(--clr-bg);
     line-height: 1.5;
     overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
@@ -56,7 +61,7 @@ ul {
 }
 
 .text-aira-orange {
-    color: var(--aira-orange);
+    color: var(--clr-orange);
 }
 
 .aira-logo {
@@ -66,8 +71,8 @@ ul {
 }
 
 .aira-contact-btn {
-    background-color: var(--aira-orange);
-    color: var(--aira-bg);
+    background-color: var(--clr-orange);
+    color: var(--clr-bg);
     border-radius: 100px;
     padding: 12px 32px;
 }
@@ -199,7 +204,7 @@ ul {
 .aira-shape-6 {
     width: 100px;
     height: 100px;
-    background: var(--aira-yellow);
+    background: var(--clr-yellow);
     border-radius: 30px;
     transform: rotate(15deg);
     top: 10%;
@@ -209,7 +214,7 @@ ul {
 .aira-shape-7 {
     width: 60px;
     height: 140px;
-    background: var(--aira-orange);
+    background: var(--clr-orange);
     border-radius: 100px;
     transform: rotate(45deg);
     top: 25%;
@@ -219,7 +224,7 @@ ul {
 .aira-shape-8 {
     width: 90px;
     height: 90px;
-    background: var(--aira-blue);
+    background: var(--clr-blue);
     border-radius: 50%;
     bottom: 15%;
     left: 18%;
@@ -250,8 +255,8 @@ ul {
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    background: var(--aira-badge-orange);
-    color: var(--aira-orange);
+    background: var(--clr-badge-orange);
+    color: var(--clr-orange);
     padding: 7px 18px;
     border-radius: 100px;
     font-size: 11px;
@@ -266,13 +271,13 @@ ul {
     line-height: 0.95;
     letter-spacing: -4px;
     margin-bottom: 30px;
-    color: var(--aira-dark);
+    color: var(--clr-dark);
 }
 
 .hero-subtitle {
     font-size: 24px;
     font-weight: 500;
-    color: var(--aira-text-muted);
+    color: var(--clr-text-muted);
     max-width: 650px;
     margin: 0 auto 50px;
 }
@@ -284,7 +289,7 @@ ul {
 }
 
 .btn-hero-primary {
-    background: var(--aira-orange);
+    background: var(--clr-orange);
     color: #fff;
     padding: 18px 36px;
     border-radius: 100px;
@@ -299,7 +304,7 @@ ul {
 .btn-hero-outline {
     background: transparent;
     border: 2px solid #EEEEEE;
-    color: var(--aira-dark);
+    color: var(--clr-dark);
     padding: 18px 36px;
     border-radius: 100px;
     font-weight: 700;
@@ -315,7 +320,7 @@ ul {
     font-size: 10px;
     font-weight: 800;
     letter-spacing: 3px;
-    color: var(--aira-orange);
+    color: var(--clr-orange);
     margin-bottom: 12px;
     display: block;
 }
@@ -332,7 +337,7 @@ ul {
 .mouse-wheel {
     width: 4px;
     height: 8px;
-    background: var(--aira-orange);
+    background: var(--clr-orange);
     border-radius: 2px;
     position: absolute;
     top: 6px;
@@ -363,7 +368,7 @@ ul {
 
 .section-desc {
     font-size: 18px;
-    color: var(--aira-text-muted);
+    color: var(--clr-text-muted);
     max-width: 550px;
     margin-bottom: 20px;
 }
@@ -381,16 +386,16 @@ ul {
 }
 
 .dot-1 {
-    background: var(--aira-orange);
+    background: var(--clr-orange);
     width: 35px;
 }
 
 .dot-2 {
-    background: var(--aira-yellow-text);
+    background: var(--clr-yellow-text);
 }
 
 .dot-3 {
-    background: var(--aira-blue-text);
+    background: var(--clr-blue-text);
 }
 
 .services {
@@ -411,7 +416,7 @@ ul {
     height: 100%;
 }
 
-.aira-card .card-icon {
+.card-icon {
     width: 55px;
     height: 55px;
     border-radius: 12px;
@@ -422,22 +427,28 @@ ul {
     margin-bottom: 30px;
 }
 
-.aira-card .icon-orange,
-.aira-card .icon-set-1 {
-    background: var(--aira-card-orange);
-    color: var(--aira-orange);
+.card-icon.icon-orange,
+.card-icon.icon-set-1 {
+    background: var(--clr-card-orange);
+    color: var(--clr-orange);
 }
 
-.aira-card .icon-blue,
-.aira-card .icon-set-2 {
-    background: var(--aira-card-blue);
-    color: var(--aira-blue-text);
+.card-icon.icon-yellow,
+.card-icon.icon-set-2 {
+    background: var(--clr-card-yellow);
+    color: var(--clr-yellow);
 }
 
-.aira-card .icon-yellow,
-.aira-card .icon-set-3 {
-    background: var(--aira-card-yellow);
-    color: var(--aira-yellow);
+.card-icon.icon-blue,
+.card-icon.icon-set-3 {
+    background: var(--clr-card-blue);
+    color: var(--clr-blue);
+}
+
+.card-icon.icon-green,
+.card-icon.icon-set-4 {
+    background: var(--clr-card-green);
+    color: var(--clr-green);
 }
 
 .aira-card .card-title {
@@ -447,7 +458,7 @@ ul {
 
 .aira-card .card-text {
     font-size: 15px;
-    color: var(--aira-text-muted);
+    color: var(--clr-text-muted);
     line-height: 1.6;
 }
 
@@ -524,18 +535,18 @@ ul {
 }
 
 .aira-project-card .tag-orange {
-    background: var(--aira-badge-orange);
-    color: var(--aira-orange);
+    background: var(--clr-badge-orange);
+    color: var(--clr-orange);
 }
 
 .aira-project-card .tag-blue {
-    background-color: var(--aira-bg-alt);
-    color: var(--aira-blue-text);
+    background-color: var(--clr-bg-alt);
+    color: var(--clr-blue-text);
 }
 
 .aira-project-card .tag-yellow {
-    background-color: var(--aira-bg);
-    color: var(--aira-yellow-text);
+    background-color: var(--clr-bg);
+    color: var(--clr-yellow-text);
 }
 
 .aira-project-card .project-info h3 {
@@ -546,7 +557,7 @@ ul {
 
 .aira-project-card .project-info p {
     font-size: 18px;
-    color: var(--aira-text-muted);
+    color: var(--clr-text-muted);
     margin-bottom: 35px;
 }
 
@@ -565,7 +576,7 @@ ul {
 }
 
 .aira-project-card .link-case {
-    color: var(--aira-orange);
+    color: var(--clr-orange);
     font-weight: 700;
     font-size: 16px;
     display: flex;
@@ -715,7 +726,7 @@ ul {
     font-size: 64px;
     line-height: 1.1;
     margin-bottom: 30px;
-    color: var(--aira-dark);
+    color: var(--clr-dark);
 }
 
 .aira-text-pink-magic {
@@ -724,7 +735,7 @@ ul {
 
 .aira-cta-desc {
     font-size: 20px;
-    color: var(--aira-text-muted);
+    color: var(--clr-text-muted);
     max-width: 500px;
 }
 
@@ -749,10 +760,11 @@ ul {
     color: #999;
     margin-bottom: 8px;
 }
+
 .aira-cta-email-block .email-address {
     font-size: 22px;
     font-weight: 700;
-    color: var(--aira-dark);
+    color: var(--clr-dark);
     border-bottom: 2px solid #EEE;
 }
 
@@ -842,7 +854,7 @@ ul {
 
 .aira-process-item p {
     font-size: 16px;
-    color: var(--aira-text-muted);
+    color: var(--clr-text-muted);
     line-height: 1.6;
 }
 
@@ -885,7 +897,196 @@ ul {
     color: #aaa;
     cursor: not-allowed;
 }
+
 /*---pagination end---*/
+
+/*---About Page---*/
+.about-section {
+    padding-top: 140px;
+    position: relative;
+}
+
+.about-main .hero-title {
+    font-size: 80px;
+    letter-spacing: -2px;
+    margin-bottom: 25px;
+}
+
+.about-main .hero-subtitle {
+    margin: 0 0 40px;
+    font-size: 20px;
+    text-align: justify;
+}
+
+.aira-info-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    background: #FFF;
+    border: 1px solid #F1F3F5;
+    padding: 35px;
+    border-radius: 40px;
+    margin-bottom: 40px;
+}
+
+.info-box {
+    padding-left: 20px;
+}
+
+.info-box .info-tag {
+    display: block;
+    font-size: 10px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.info-box .info-val {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.info-box.color-1 {
+    border-left: 4px solid var(--clr-orange);
+}
+
+.info-box.color-2 {
+    border-left: 4px solid var(--clr-blue);
+}
+
+.info-box.color-3 {
+    border-left: 4px solid var(--clr-green);
+}
+
+.info-box.color-4 {
+    border-left: 4px solid var(--clr-yellow);
+}
+
+.info-box.color-1 .info-tag {
+    color: var(--clr-orange);
+}
+
+.info-box.color-2 .info-tag {
+    color: var(--clr-blue);
+}
+
+.info-box.color-3 .info-tag {
+    color: var(--clr-green);
+}
+
+.info-box.color-4 .info-tag {
+    color: var(--clr-yellow);
+}
+
+.aira-quote {
+    font-size: 20px;
+    font-style: italic;
+    border-left: 4px solid #00D1FF;
+    padding: 25px 35px;
+    background: #F0FDFF;
+    border-radius: 15px;
+    color: #333;
+    text-align: justify;
+}
+
+.toolkit-head-title {
+    font-size: 32px;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.tool-stack {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.tool-card {
+    padding: 35px;
+    border-radius: 30px;
+}
+.tool-card.wide {
+    grid-column: span 2;
+}
+
+.tool-card h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.tool-card p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.progress-bg {
+    width: 100%;
+    height: 6px;
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    border-radius: 10px;
+}
+
+.tool-card.tool-set-1 {
+    background: #fffbf9;
+}
+.tool-card.tool-set-2 {
+    background: #fffff8;
+}
+.tool-card.tool-set-3 {
+    background: #f8f8ff;
+}
+.tool-card.tool-set-4 {
+    background: #f7fff7;
+}
+
+.tool-card.tool-set-1 .progress-bar {
+    background: var(--clr-orange);
+}
+.tool-card.tool-set-2 .progress-bar {
+    background: var(--clr-yellow);
+}
+.tool-card.tool-set-3 .progress-bar {
+    background: var(--clr-blue);
+}
+.tool-card.tool-set-4 .progress-bar {
+    background: var(--clr-green);
+}
+
+
+.aira-ready-cta {
+    margin-top: 50px;
+    background: var(--clr-orange);
+    padding: 50px;
+    border-radius: 40px;
+    color: rgb(255, 255, 255);
+    align-items: center;
+}
+
+.aira-ready-cta h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+.aira-ready-cta p {
+    text-align: center;
+}
+
+.aira-ready-cta .btn-hero-primary {
+    background: #FFF;
+    color: #FF7D52;
+    box-shadow: none;
+    justify-content: space-between;
+}
+
+/*---About Page End---*/
 
 /*---footer---*/
 .footer {
@@ -914,7 +1115,7 @@ ul {
 }
 
 .footer-brand p {
-    color: var(--aira-text-muted);
+    color: var(--clr-text-muted);
     font-size: 16px;
     line-height: 1.6;
     max-width: 300px;
@@ -941,11 +1142,11 @@ ul {
 .footer-column ul li a {
     font-size: 16px;
     font-weight: 700;
-    color: var(--aira-dark);
+    color: var(--clr-dark);
 }
 
 .footer-column ul li a:hover {
-    color: var(--aira-orange);
+    color: var(--clr-orange);
 }
 
 .connect-link {
@@ -1014,7 +1215,7 @@ ul {
     border-top: 1px solid #F1F3F5;
     font-size: 13px;
     font-weight: 500;
-    color: var(--aira-text-muted);
+    color: var(--clr-text-muted);
 }
 
 .handcrafted-badge {
